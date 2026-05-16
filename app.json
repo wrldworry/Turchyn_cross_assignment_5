@@ -1,0 +1,18 @@
+{
+  "expo": {
+    "name": "Turchyn Cross Assignment 5",
+    "slug": "turchyn-cross-assignment-5",
+    "version": "1.0.0",
+    "orientation": "default",
+    "userInterfaceStyle": "light",
+    "assetBundlePatterns": ["**/*"],
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#FFFFFF"
+      }
+    }
+  }
+}
